@@ -1,0 +1,21 @@
+# Telegram Bot с Claude AI
+
+AI-бот для Telegram с интеграцией Claude API. Работает как в личных сообщениях, так и в групповых чатах.
+
+## Возможности
+
+- ✅ Работа в личных сообщениях
+- ✅ Работа в групповых чатах
+- ✅ Сохранение контекста беседы
+- ✅ Интеграция с Claude API (Anthropic)
+- ✅ Настраиваемые параметры модели
+- ✅ Простая настройка и запуск
+
+## Быстрый старт
+
+### 1. Установка
+
+```bash
+git clone https://github.com/Blagovav/turbotaimer_bot.git
+cd turbotaimer_bot
+npm install
